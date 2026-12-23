@@ -296,13 +296,11 @@ export class ProsemirrorBinding {
         const itemIndex = Y.findIndexSS(historyStructs, historyType._item.id.clock)
         const item = historyStructs[itemIndex]
 
-        if (
-          !(
-            item instanceof Y.Item &&
-            item.content instanceof Y.ContentType &&
-            item.content.type instanceof Y.XmlFragment
-          )
-        ) {
+        if (!(
+          item instanceof Y.Item &&
+          item.content instanceof Y.ContentType &&
+          item.content.type instanceof Y.XmlFragment
+        )) {
           throw error.unexpectedCase()
         }
 
