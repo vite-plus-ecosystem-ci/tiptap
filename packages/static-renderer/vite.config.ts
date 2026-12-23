@@ -20,7 +20,7 @@ export default defineConfig({
     sourcemap: true,
     target: 'es2022',
     format: ['esm', 'cjs'],
-    deps: { neverBundle: [/^[^./]/] },
+    deps: { neverBundle: [/^(?!src\/)[^./]/] },
     outExtensions: tsupCompatibleExtensions,
   })),
 })
